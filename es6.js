@@ -65,9 +65,9 @@ const player = {
   level: 3
 }
 
-const playerName = player.name;
-const tier = player.tier;
+// const playerName = player.name;
+// const tier = player.tier;
 
-const {name, tier: playerName} = player;
-console.log("🚀 ~ name:", name);
-console.log("🚀 ~ tier:", tier);
+const {tier, name: playerName} = player
+console.log("🚀 ~ playerName:", playerName)
+console.log("🚀 ~ tier:", tier)
